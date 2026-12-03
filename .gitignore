@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.spec
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 运行时生成
+config.json
+hosts.bak_*
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
